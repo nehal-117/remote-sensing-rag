@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+openai
+python-dotenv
